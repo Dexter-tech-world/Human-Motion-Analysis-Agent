@@ -1,0 +1,38 @@
+# Sensitive Data (Git-ignored for security)
+.env
+.env.*
+*.json
+!package.json
+!tsconfig.json
+!composer.json
+ng12-service-account.json
+backend/ng12-service-account.json
+backend/credentials.json
+
+# Local Data & Processing Results
+uploads/
+processed/
+backend/processed/
+backend/uploads/
+*.mp4
+*.png
+*.jpg
+*.jpeg
+.DS_Store
+
+# Python Environment
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Frontend Build
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# IDE Configuration
+.vscode/
+.idea/
